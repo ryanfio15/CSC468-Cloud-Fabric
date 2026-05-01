@@ -1,0 +1,31 @@
+# ── FABRIC infrastructure ────────────────────────────────────────────────────
+export FABRIC_CREDMGR_HOST=cm.fabric-testbed.net
+export FABRIC_ORCHESTRATOR_HOST=orchestrator.fabric-testbed.net
+export FABRIC_CORE_API_HOST=uis.fabric-testbed.net
+
+export FABRIC_PROJECT_ID= Enter Project ID
+
+export FABRIC_TOKEN_LOCATION=fabric_config/tokens.json
+
+export FABRIC_BASTION_HOST=bastion.fabric-testbed.net
+export FABRIC_BASTION_USERNAME= Enter Fabric Username
+
+export FABRIC_BASTION_KEY_LOCATION=fabric_config/fabric_bastion_key
+export FABRIC_BASTION_SSH_CONFIG_FILE=fabric_config/ssh_config
+export FABRIC_SLICE_PRIVATE_KEY_FILE=fabric_config/slice_key
+export FABRIC_SLICE_PUBLIC_KEY_FILE=fabric_config/slice_key.pub
+
+export FABRIC_SSH_COMMAND_LINE="ssh -F fabric_config/ssh_config {{ _self_.username }}@{{ _self_.management_ip }}"
+
+export FABRIC_LOG_FILE=fabric_config/fablib.log
+export FABRIC_LOG_LEVEL=INFO
+
+export FABRIC_AVOID=''
+
+# ── Slice configuration ──────────────────────────────────────────────────────
+export FABRIC_SLICE_NAME=ai-code-review
+export FABRIC_NODE_NAME=node0
+
+# ── Application secrets ──────────────────────────────────────────────────────
+export GITHUB_TOKEN= Enter Secret
+export ANTHROPIC_API_KEY= Enter Secret

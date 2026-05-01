@@ -1,0 +1,17 @@
+.env
+fabric/fabric_config/fabric_rc
+fabric/fabric_config/tokens.json
+fabric/fabric_config/fabric_bastion_key
+fabric/fabric_config/fabric_bastion_key.pub
+fabric/fabric_config/slice_key
+fabric/fabric_config/slice_key.pub
+fabric/fabric_config/fablib.log
+fabric/fabric_config/ssh_config
+.idea/
+fabric/_tab_*.sh
+.claude/
+__pycache__/
+*.pyc
+slice_info.json
+venv/
+venv_wsl/
